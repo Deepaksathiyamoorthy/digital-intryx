@@ -1,0 +1,112 @@
+@import '../../styles/variables';
+
+.testimonials-section {
+    width: 100vw;
+    background-color: #ffffff;
+    padding: 8rem 5% 6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: $font-primary;
+
+    .testi-header {
+        width: 100%;
+        max-width: 1200px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 6rem;
+
+        @media (max-width: 768px) {
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            line-height: 1.2;
+        }
+
+        p {
+            color: #6b7280;
+            font-size: 1rem;
+            line-height: 1.5;
+            text-align: right;
+            max-width: 400px;
+
+            @media (max-width: 768px) {
+                text-align: left;
+            }
+        }
+    }
+
+    .testi-grid {
+        width: 100%;
+        max-width: 1200px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 4rem;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            max-width: 600px;
+        }
+
+        .testi-card {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+
+            .profile-row {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                margin-bottom: 0.5rem;
+
+                .profile-img {
+                    width: 52px;
+                    height: 52px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                }
+
+                .profile-info {
+                    display: flex;
+                    flex-direction: column;
+
+                    h4 {
+                        font-size: 1.05rem;
+                        font-weight: 600;
+                        color: #1a1a1a;
+                    }
+
+                    span {
+                        font-size: 0.9rem;
+                        color: #6b7280;
+                    }
+                }
+            }
+
+            .stars {
+                display: flex;
+                gap: 0.2rem;
+            }
+
+            .quote {
+                font-size: 1.15rem;
+                font-weight: 700;
+                color: #1a1a1a;
+                line-height: 1.4;
+            }
+
+            .full-review {
+                color: #4b5563;
+                font-size: 1rem;
+                line-height: 1.6;
+            }
+        }
+    }
+}

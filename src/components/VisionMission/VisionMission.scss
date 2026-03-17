@@ -1,0 +1,81 @@
+@import '../../styles/variables';
+
+.vision-mission-section {
+    width: 100vw;
+    background-color: #fafafa;
+    padding: 6rem 5%;
+    display: flex;
+    justify-content: center;
+    font-family: $font-primary;
+
+    .vm-container {
+        width: 100%;
+        max-width: 1100px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+        }
+
+        .vm-card {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 16px;
+            padding: 3.5rem 3rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+            transition: transform 0.3s ease;
+
+            &:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+            }
+
+            .icon-wrapper {
+                margin-bottom: 2rem;
+                display: inline-block;
+
+                &.badge-icon {
+                    background: #dbeafe;
+                    /* light blue */
+                    border-radius: 8px;
+                    padding: 0.5rem;
+                }
+            }
+
+            h2 {
+                font-size: 1.8rem;
+                font-weight: 700;
+                color: #1a1a1a;
+                margin-bottom: 1.5rem;
+            }
+
+            ul {
+                list-style-type: none;
+                padding-left: 0;
+
+                li {
+                    position: relative;
+                    padding-left: 1.5rem;
+                    margin-bottom: 1.5rem;
+                    color: #4b5563;
+                    font-size: 1.05rem;
+                    line-height: 1.6;
+
+                    &::before {
+                        content: '•';
+                        position: absolute;
+                        left: 0;
+                        color: #6b7280;
+                        font-weight: bold;
+                    }
+
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+                }
+            }
+        }
+    }
+}

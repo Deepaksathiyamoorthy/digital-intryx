@@ -1,0 +1,28 @@
+$bg-color: #030514;
+$grid-color: rgba(255, 255, 255, 0.03);
+$text-primary: #ffffff;
+$text-secondary: #a1a1aa;
+$accent-blue: #004ee2;
+$glass-bg: rgba(255, 255, 255, 0.05);
+$glass-border: rgba(255, 255, 255, 0.1);
+
+$font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+
+@mixin glass-panel {
+  background: $glass-bg;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid $glass-border;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

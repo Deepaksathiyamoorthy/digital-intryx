@@ -1,0 +1,86 @@
+@import '../../styles/variables';
+
+.industries-section {
+    width: 100vw;
+    background-color: #f9fafb;
+    /* Off-white background matching reference */
+    padding: 8rem 5% 10rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: $font-primary;
+
+    .industries-title {
+        font-size: 2.8rem;
+        font-weight: 700;
+        color: #1a1a1a;
+        margin-bottom: 6rem;
+        text-align: center;
+        letter-spacing: -0.02em;
+    }
+
+    .industries-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, auto);
+        gap: 3rem 4rem;
+        /* vertical gap, horizontal gap */
+        width: 100%;
+        max-width: 1100px;
+        position: relative;
+
+        @media (max-width: 900px) {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+
+            .industry-card {
+                width: 100%;
+                max-width: 400px;
+                height: auto !important;
+                min-height: 280px;
+            }
+        }
+
+        .industry-card {
+            background: #ffffff;
+            border: 1px solid #e5e5e5;
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 320px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+            &:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+            }
+
+            .card-top {
+                .industry-icon {
+                    font-size: 2rem;
+                    display: block;
+                    margin-bottom: 1rem;
+                    /* In styling we're using emojis for now as per plan */
+                    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+                }
+
+                .industry-name {
+                    font-size: 1.4rem;
+                    font-weight: 700;
+                    color: #1a1a1a;
+                }
+            }
+
+            .industry-description {
+                color: #6b7280;
+                font-size: 0.95rem;
+                line-height: 1.5;
+            }
+        }
+    }
+}

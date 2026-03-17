@@ -1,0 +1,68 @@
+@import '../../styles/variables';
+
+.bottom-banner-container {
+    position: relative;
+    width: 100%;
+    background: black;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+    padding: 1.5rem 0;
+    z-index: 20;
+
+    .marquee-content {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+        animation: scroll 30s linear infinite;
+
+        .banner-item {
+            display: inline-flex;
+            align-items: center;
+            padding: 0 1.5rem;
+
+            .text {
+                font-family: serif;
+                /* The reference image uses a serif font for these text items */
+                font-size: 2rem;
+                color: white;
+                /* Note: For better similarity to the reference image we use an outlined text, 
+           or a generic white text based on the visual. The reference uses a slightly outlined/serif text */
+            }
+
+            .sparkle {
+                margin: 0 1.5rem;
+                width: 32px;
+                height: 32px;
+                color: #60a5fa;
+                /* Light blue sparkle */
+                flex-shrink: 0;
+                filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.8));
+            }
+        }
+    }
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Specific styling for the serif/outlined text elements */
+.font-serif {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px white;
+    /* Thicker and pure white stroke to match reference */
+}
+
+.text-solid {
+    color: white;
+}

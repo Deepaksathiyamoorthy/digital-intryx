@@ -1,0 +1,77 @@
+@import '../../styles/variables';
+
+.how-we-work-section {
+    width: 100vw;
+    background-color: #000000;
+    padding: 8rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-family: $font-primary;
+
+    .hww-header {
+        text-align: center;
+        margin-bottom: 8rem;
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        p {
+            color: #a3a3a3;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+    }
+
+    .hww-timeline {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6rem;
+        width: 100%;
+        max-width: 800px;
+
+        .hww-stage {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+
+            .stage-icon {
+                margin-bottom: 1.5rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                img {
+                    width: 32px;
+                    /* Small icon size consistent with reference */
+                    height: auto;
+                    object-fit: contain;
+                    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.1));
+                }
+            }
+
+            .stage-title {
+                font-size: 2.5rem;
+                font-weight: 600;
+                margin-bottom: 1rem;
+                letter-spacing: -0.02em;
+            }
+
+            .stage-description {
+                color: #a3a3a3;
+                font-size: 0.95rem;
+                line-height: 1.6;
+                max-width: 500px;
+            }
+        }
+    }
+}

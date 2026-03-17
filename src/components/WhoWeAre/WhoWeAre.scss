@@ -1,0 +1,111 @@
+@import '../../styles/variables';
+
+.who-we-are-section {
+    width: 100vw;
+    background-color: #ffffff;
+    padding: 6rem 5%;
+    display: flex;
+    justify-content: center;
+    font-family: $font-primary;
+
+    .who-we-are-container {
+        width: 100%;
+        max-width: 1200px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6rem;
+        align-items: center;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        .wwa-image-col {
+            position: relative;
+
+            .img-wrapper {
+                position: relative;
+                width: 100%;
+                border-radius: 20px;
+                overflow: hidden;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+                img {
+                    width: 100%;
+                    height: auto;
+                    object-fit: cover;
+                    display: block;
+                }
+
+                .bubble-quote {
+                    position: absolute;
+                    bottom: 0;
+                    left: 50%;
+                    transform: translate(-50%, 50%);
+                    /* Hang over the edge */
+                    background-color: #3b82f6;
+                    color: white;
+                    padding: 1rem 2rem;
+                    border-radius: 12px;
+                    font-size: 1rem;
+                    font-weight: 500;
+                    text-align: center;
+                    width: 90%;
+                    max-width: 400px;
+                    box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
+                    z-index: 10;
+                }
+            }
+        }
+
+        .wwa-text-col {
+            display: flex;
+            flex-direction: column;
+
+            h2 {
+                font-size: 2.2rem;
+                font-weight: 700;
+                color: #1a1a1a;
+                margin-bottom: 1.5rem;
+            }
+
+            p {
+                color: #4b5563;
+                font-size: 1.05rem;
+                line-height: 1.6;
+                margin-bottom: 1.5rem;
+            }
+
+            .secondary-desc {
+                margin-bottom: 2.5rem;
+            }
+
+            .commitment-block {
+                border-left: 3px solid #3b82f6;
+                padding-left: 1.5rem;
+                margin-top: 1rem;
+
+                h3 {
+                    font-size: 3rem;
+                    font-weight: 700;
+                    color: #3b82f6;
+                    line-height: 1;
+                    margin-bottom: 0.5rem;
+                }
+
+                h4 {
+                    font-size: 1.1rem;
+                    font-weight: 700;
+                    color: #1a1a1a;
+                    margin-bottom: 0.3rem;
+                }
+
+                p {
+                    margin-bottom: 0;
+                    font-size: 0.95rem;
+                }
+            }
+        }
+    }
+}

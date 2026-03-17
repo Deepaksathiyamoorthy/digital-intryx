@@ -1,0 +1,72 @@
+@import '../../styles/variables';
+
+.hero-section {
+    min-height: 100vh;
+    @include flex-center;
+    flex-direction: column;
+    text-align: center;
+    padding: 8rem 2rem 2rem;
+    position: relative;
+
+    .hero-content {
+        max-width: 900px;
+        z-index: 10;
+        margin-bottom: 4rem;
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+            color: white;
+            /* Solid white instead of gradient */
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: #E0E0E0;
+            /* Lighter grey for better contrast */
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.6;
+        }
+
+        .hero-cta {
+            background: transparent;
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 0.8rem 2rem;
+            border-radius: 100px;
+            font-size: 1rem;
+            font-weight: 500;
+            @include flex-center;
+            gap: 0.8rem;
+            margin: 0 auto;
+            transition: all 0.3s ease;
+
+            &:hover {
+                background: rgba(255, 255, 255, 0.05);
+                border-color: rgba(255, 255, 255, 0.6);
+
+                .arrow {
+                    transform: translateX(4px);
+                }
+            }
+
+            .arrow {
+                transition: transform 0.3s ease;
+            }
+        }
+    }
+
+    .hero-mockup {
+        width: 100%;
+        max-width: 1000px;
+        height: 60vh;
+        background: #D9D9D9;
+        /* Solid light grey as in the reference */
+        border-radius: 12px 12px 0 0;
+        z-index: 10;
+    }
+}

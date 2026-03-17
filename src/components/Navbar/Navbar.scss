@@ -1,0 +1,74 @@
+@import '../../styles/variables';
+
+.navbar-container {
+    position: absolute;
+    /* Ensures it stays exactly at the top instead of scrolling */
+    top: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1000px;
+    z-index: 1000;
+    /* Increased to ensure it's always clickable */
+
+    .navbar {
+        @include flex-between;
+        padding: 0.6rem 0.6rem 0.6rem 2rem;
+        border-radius: 100px;
+        background: #4B4B4B;
+        /* Solid dark grey */
+        border: none;
+
+        .brand {
+            @include flex-center;
+            gap: 0.5rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: white;
+
+            .logo-icon {
+                width: 24px;
+                height: 24px;
+                background: #3b82f6;
+                /* Solid blue */
+                mask: url('data:image/svg+xml;utf8,<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L17 7L12 12L7 7L12 2Z" fill="black"/><path d="M2 12L7 7L12 12L7 17L2 12Z" fill="black"/><path d="M22 12L17 7L12 12L17 17L22 12Z" fill="black"/><path d="M12 22L17 17L12 12L7 17L12 22Z" fill="black"/></svg>') center/contain no-repeat;
+                -webkit-mask: url('data:image/svg+xml;utf8,<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L17 7L12 12L7 7L12 2Z" fill="black"/><path d="M2 12L7 7L12 12L7 17L2 12Z" fill="black"/><path d="M22 12L17 7L12 12L17 17L22 12Z" fill="black"/><path d="M12 22L17 17L12 12L7 17L12 22Z" fill="black"/></svg>') center/contain no-repeat;
+            }
+        }
+
+        .nav-links {
+            @include flex-center;
+            gap: 2.5rem;
+
+            a {
+                color: #E0E0E0;
+                font-size: 0.85rem;
+                font-weight: 400;
+                transition: color 0.3s ease;
+
+                &:hover {
+                    color: white;
+                }
+            }
+
+            @media (max-width: 768px) {
+                display: none;
+            }
+        }
+
+        .cta-button {
+            background: white;
+            color: black;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0.6rem 1.5rem;
+            border-radius: 100px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+
+            &:hover {
+                transform: scale(1.05);
+                background: #f0f0f0;
+            }
+        }
+    }
+}
